@@ -20,62 +20,64 @@ This directory contains the implementation of two fundamental deep generative mo
 ### Output Directory
 - `outputs/` - Contains all generated images, models, and training logs
 
-## Requirements
+## Quick Start Guide
 
-Create Virtual environment
-```
-    python3 -m venv venv
-```
+Follow these steps to run the project:
 
-Activate the virtual environment
-```
-    source venv/bin/activate
+### Step 1: Clone the Repository
+```bash
+git clone https://github.com/krpraveen0/ml-assignment-7.git
+cd ml-assignment-7
 ```
 
-Install dependencies:
+### Step 2: Create Virtual Environment
+```bash
+python3 -m venv venv
+```
+
+### Step 3: Activate Virtual Environment
+```bash
+source venv/bin/activate
+```
+
+### Step 4: Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
+
+### Step 5: Download Dataset
+```bash
+python download_dataset.py
+```
+
+### Step 6: Run Denoising Autoencoder
+```bash
+python denoising_autoencoder.py
+```
+
+This will train the model and save results to the `outputs/` folder.
+
+### Step 7: Run DCGAN
+```bash
+python dcgan.py
+```
+
+This will train the GAN and save generated images to the `outputs/` folder.
+
+### Step 8: View Results
+Check the `outputs/` directory for:
+- Loss curves
+- Generated images
+- Trained models
+- Training logs
+
+## Requirements
 
 Required packages:
 - tensorflow>=2.10.0
 - numpy>=1.21.0
 - matplotlib>=3.5.0
 - scipy (for synthetic data generation)
-
-## Usage
-
-### 1. Generate Synthetic Dataset (if needed)
-```bash
-python generate_synthetic_data.py
-```
-
-### 2. Run Denoising Autoencoder
-```bash
-python denoising_autoencoder.py
-```
-
-This will:
-- Train a denoising autoencoder for 5 epochs
-- Generate loss curves and reconstruction comparisons
-- Save models and visualizations to `outputs/`
-
-### 3. Run DCGAN
-```bash
-python dcgan.py
-```
-
-This will:
-- Train a DCGAN for 20 epochs
-- Generate loss curves and synthetic images
-- Save models and visualizations to `outputs/`
-
-### 4. Compile Report
-```bash
-pdflatex report.tex
-```
-
-Or upload `report.tex` to Overleaf and compile online.
 
 ## Architecture Details
 
